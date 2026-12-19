@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.coverage
+*.py[cod]
+
+# Browser test artifacts
+frontend/test-results/
+frontend/playwright-report/
+
+# Database backups contain application data and must never be committed.
+/backups/
+
+# Production credentials and isolated Docker client configuration.
+.env.production
+.docker-config/
